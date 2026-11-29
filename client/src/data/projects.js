@@ -31,6 +31,11 @@ import obeliskV06ContinentRuinsDesktop from '../assets/projects/obelisk/v06-cont
 import obeliskV06RuinsExpeditionDesktop from '../assets/projects/obelisk/v06-ruins-expedition-desktop.webp'
 import obeliskV06SteelCitadelDesktop from '../assets/projects/obelisk/v06-steel-citadel-desktop.webp'
 import obeliskV06WatermillAutocraftDesktop from '../assets/projects/obelisk/v06-watermill-autocraft-desktop.webp'
+import obeliskV07AlliedSupportConvoyDesktop from '../assets/projects/obelisk/v07-allied-support-convoy-desktop.webp'
+import obeliskV07DevRemainingWoodDesktop from '../assets/projects/obelisk/v07-dev-remaining-wood-desktop.webp'
+import obeliskV07ObeliskBlueprintsDesktop from '../assets/projects/obelisk/v07-obelisk-blueprints-desktop.webp'
+import obeliskV07ObeliskExpeditionDesktop from '../assets/projects/obelisk/v07-obelisk-expedition-desktop.webp'
+import obeliskV07SteelArsenalMythicDesktop from '../assets/projects/obelisk/v07-steel-arsenal-mythic-desktop.webp'
 import portfolioAboutDesktop from '../assets/projects/portfolio/about-desktop.webp'
 import portfolioCover from '../assets/projects/portfolio/cover.webp'
 import portfolioHomeMobile from '../assets/projects/portfolio/home-mobile.webp'
@@ -431,12 +436,12 @@ export const PROJECTS = [
       timeline: { en: 'Nov 2026 - Present', pt: 'Nov 2026 - Presente' },
     },
     summary: {
-      en: 'Asynchronous desktop browser MMORTS inspired by Tribal Wars & TerraFirmaCraft—featuring a deterministic world engine across 4 playable Ages.',
-      pt: 'MMORTS assíncrono para navegador desktop inspirado em Tribal Wars e TerraFirmaCraft—com motor determinístico e 4 Eras jogáveis.',
+      en: 'Asynchronous desktop browser MMORTS inspired by Tribal Wars & TerraFirmaCraft—featuring a deterministic world engine across all 5 Ages.',
+      pt: 'MMORTS assíncrono para navegador desktop inspirado em Tribal Wars e TerraFirmaCraft—com motor determinístico nas 5 Eras jogáveis.',
     },
     description: {
-      en: 'Asynchronous, desktop-browser MMORTS combining Tribal Wars-style world exploration and marketplace trading with TerraFirmaCraft-inspired geological scarcity, prospecting, and seasonal survival. v0.6.0 adds the Iron Age vertical slice on top of Stone, Copper & Bronze Ages: evolving multi-tier buildings, 50 deterministic Continent Ruins with Blueprint recovery, Windmill/Watermill auto-crafting, Coal & Steel smelting, Knight/Heavy Wagon/Merchant Ship units, Colonization, Abandoned Village Conquest, and the 1-Capital rule—backed by 75 automated Vitest tests.',
-      pt: 'MMORTS assíncrono para navegador desktop que combina exploração e comércio ao estilo Tribal Wars com escassez geológica, prospeção e sobrevivência sazonal inspiradas no TerraFirmaCraft. A v0.6.0 adiciona o vertical slice da Idade do Ferro sobre Pedra, Cobre e Bronze: edifícios evolutivos multi-nível, 50 Ruínas determinísticas no Continente com Blueprints, Moinhos automáticos, fundição de Carvão/Aço, Cavaleiros/Carroças/Navios, Colonização, Conquista de Aldeias Abandonadas e regra de 1 Capital—com 75 testes Vitest.',
+      en: 'Asynchronous, desktop-browser MMORTS combining Tribal Wars-style world exploration and marketplace trading with TerraFirmaCraft-inspired geological scarcity, prospecting, and seasonal survival. v0.7.0 completes all 5 Ages (Stone through Steel): Tier 5 evolving buildings, 9 Steel tools, Black/Red/Blue Mythic Steel alloys, 3-depth Obelisk expeditions (Outer Ring, Inner Sanctum, Obelisk Core), Tribal Wars-style Support Garrisons & Resource Convoys, and Sandbox Test Mode—backed by 87 automated Vitest tests.',
+      pt: 'MMORTS assíncrono para navegador desktop que combina exploração e comércio ao estilo Tribal Wars com escassez geológica, prospeção e sobrevivência sazonal inspiradas no TerraFirmaCraft. A v0.7.0 conclui as 5 Eras (da Pedra ao Aço): edifícios evolutivos Tier 5, 9 ferramentas em Aço, ligas míticas Black/Red/Blue Steel, expedições em 3 profundidades no Obelisco, guarnições de Apoio e Comboios de Recursos entre aldeias e Test Mode no Sandbox—com 87 testes Vitest.',
     },
     highlights: [
       {
@@ -448,20 +453,20 @@ export const PROJECTS = [
         pt: 'Lei de Escala 25×: gera 6.250.000 sub-tiles on-demand a partir do tileSeed com interpolação segura para Fog of War',
       },
       {
-        en: 'Iron Age & expansion: 50 Continent Ruins with Blueprints, Windmill/Watermill auto-crafting, Colonization, Bandit Conquest, and 1-Capital rule',
-        pt: 'Idade do Ferro e expansão: 50 Ruínas com Blueprints, Moinhos de Vento/Água automáticos, Colonização, Conquista de Bandidos e regra de 1 Capital',
+        en: 'Steel Age & Obelisk endgame: Tier 5 evolving buildings, Black/Red/Blue Mythic Steel alloys, 3-depth Obelisk expeditions, and inter-settlement Support/Resource Convoys',
+        pt: 'Idade do Aço e Obelisco: edifícios Tier 5, ligas míticas Black/Red/Blue Steel, expedições em 3 profundidades no Obelisco e Apoio/Comboios entre aldeias',
       },
       {
-        en: 'Stone, Copper & Bronze systems: Smithy 6-tool split, N/P/K farming, Watchtower 3×3 aura, Port, Barracks, 2-tab Market, and FEFO survival',
-        pt: 'Sistemas Pedra/Cobre/Bronze: 6 ferramentas no Smithy, agricultura N/P/K, Watchtower 3×3, Port, Barracks, Mercado e sobrevivência FEFO',
+        en: 'Stone through Iron systems: 50 Ruins & Blueprints, Windmill/Watermill auto-crafting, Colonization, Bandit Conquest, N/P/K farming, and FEFO survival',
+        pt: 'Sistemas Pedra–Ferro: 50 Ruínas e Blueprints, Moinhos automáticos, Colonização, Conquista de Bandidos, agricultura N/P/K e sobrevivência FEFO',
       },
       {
-        en: 'HTML5 Canvas with evolving multi-tier City/Wall overlays, Ruin markers, timed recruitment, 10% task cancel window, and Gameplay/Dev heatmaps',
-        pt: 'HTML5 Canvas com overlays evolutivos de Cidade/Muralha, marcadores de Ruínas, recrutamento cronometrado, cancelamento de 10% e mapas Gameplay/Dev',
+        en: 'HTML5 Canvas with Tier 1–5 City/Wall overlays, Dev remaining-deposit heatmaps, Sandbox Test Mode, and HUD condition/degradation readouts',
+        pt: 'HTML5 Canvas com overlays Cidade/Muralha Tier 1–5, mapas Dev de depósitos restantes, Test Mode no Sandbox e indicadores de condição/degradação',
       },
       {
-        en: 'Verified by 75 automated Vitest tests across 7 suites (determinism, invariants, Stone/Copper/Bronze/Iron Age math, and benchmarks)',
-        pt: 'Verificado por 75 testes automatizados Vitest em 7 suites (determinismo, invariantes, matemática das 4 Eras e benchmarks)',
+        en: 'Verified by 87 automated Vitest tests across 7 suites (determinism, invariants, all 5 Ages math, and benchmarks)',
+        pt: 'Verificado por 87 testes automatizados Vitest em 7 suites (determinismo, invariantes, matemática das 5 Eras e benchmarks)',
       },
     ],
     techStack: [
@@ -479,6 +484,76 @@ export const PROJECTS = [
     thumbnail: obeliskCover,
     screenshots: [],
     versions: [
+      {
+        version: 'v0.7.0',
+        title: {
+          en: 'Steel Age, Mythic Alloys, Obelisk & Convoys',
+          pt: 'Idade do Aço, Ligas Míticas, Obelisco & Comboios',
+        },
+        date: 'Nov 2026',
+        changes: [
+          {
+            en: 'Added Steel Age vertical slice: Tier 5 evolving buildings (Crucible Furnace, Steel Master Arsenal, Bastion, Steel Mills), 9 Steel tools, and Black/Red/Blue Mythic Steel infusions',
+            pt: 'Adicionado o vertical slice da Idade do Aço: edifícios evolutivos Tier 5, 9 ferramentas de Aço e infusões míticas Black/Red/Blue Steel',
+          },
+          {
+            en: 'Added 3-depth Obelisk expeditions (Outer Ring, Inner Sanctum, Obelisk Core), Tribal Wars-style Support Garrisons & Resource Convoys, Sandbox Test Mode, and Dev remaining-deposit layers',
+            pt: 'Adicionadas expedições em 3 profundidades no Obelisco, guarnições de Apoio e Comboios de Recursos, Test Mode no Sandbox e camadas Dev de depósitos restantes',
+          },
+        ],
+        screenshots: [
+          {
+            src: obeliskV07SteelArsenalMythicDesktop,
+            device: 'desktop',
+            route: '/sandbox?modal=arsenal',
+            label: { en: 'Mythic Steel Infusion', pt: 'Infusão Aço Mítico' },
+            caption: {
+              en: 'Tier 5 Steel Master Arsenal configuring Standard, Black, Red, and Blue Mythic Steel tool infusions and Steel Plate Armor',
+              pt: 'Arsenal Mestre de Aço Tier 5 a configurar infusões de Aço Mítico (Standard, Black, Red, Blue) e Armadura de Placas de Aço',
+            },
+          },
+          {
+            src: obeliskV07ObeliskExpeditionDesktop,
+            device: 'desktop',
+            route: '/sandbox?modal=obelisk',
+            label: { en: '3-Depth Obelisk Raid', pt: 'Expedição ao Obelisco' },
+            caption: {
+              en: 'The Obelisk expedition modal with Outer Ring, Inner Sanctum, and Obelisk Core depths guarding rare Mythic Steel Blueprints',
+              pt: 'Modal de expedição ao Obelisco com 3 profundidades (Outer Ring, Inner Sanctum, Obelisk Core) e Blueprints de Aço Mítico',
+            },
+          },
+          {
+            src: obeliskV07AlliedSupportConvoyDesktop,
+            device: 'desktop',
+            route: '/sandbox?modal=allied-settlement',
+            label: { en: 'Allied Support & Convoys', pt: 'Apoio & Comboios' },
+            caption: {
+              en: 'Inter-settlement modal supporting 1-way Tribal Wars-style Support Garrisons and bulk-limited Resource Convoys',
+              pt: 'Modal entre aldeias para envio de Guarnições de Apoio num só sentido e Comboios de Recursos limitados por carga',
+            },
+          },
+          {
+            src: obeliskV07ObeliskBlueprintsDesktop,
+            device: 'desktop',
+            route: '/sandbox?modal=technologies',
+            label: { en: 'Ruin & Obelisk Codices', pt: 'Códices & Blueprints' },
+            caption: {
+              en: 'Unlocked Technologies modal displaying recovered Ruin Blueprints alongside Black, Red, and Blue Steel Obelisk Codices',
+              pt: 'Modal de Tecnologias com Blueprints recuperados de Ruínas e Códices de Aço Mítico do Obelisco',
+            },
+          },
+          {
+            src: obeliskV07DevRemainingWoodDesktop,
+            device: 'desktop',
+            route: '/sandbox?view=dev&layer=rem-wood',
+            label: { en: 'Dev: Remaining Deposits', pt: 'Dev: Depósitos Restantes' },
+            caption: {
+              en: 'Dev mode Remaining Wood deposit heatmap alongside HUD Wall 92% Defense and Cond 100% (Deg 0%) status pills',
+              pt: 'Mapa de calor Dev de Madeira Restante com indicadores de Muralha 92% e Condição 100% (Deg 0%) no HUD',
+            },
+          },
+        ],
+      },
       {
         version: 'v0.6.0',
         title: {
