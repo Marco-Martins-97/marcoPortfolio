@@ -36,6 +36,13 @@ import obeliskV07DevRemainingWoodDesktop from '../assets/projects/obelisk/v07-de
 import obeliskV07ObeliskBlueprintsDesktop from '../assets/projects/obelisk/v07-obelisk-blueprints-desktop.webp'
 import obeliskV07ObeliskExpeditionDesktop from '../assets/projects/obelisk/v07-obelisk-expedition-desktop.webp'
 import obeliskV07SteelArsenalMythicDesktop from '../assets/projects/obelisk/v07-steel-arsenal-mythic-desktop.webp'
+import obeliskV08AcademyDecryptionDesktop from '../assets/projects/obelisk/v08-academy-decryption-desktop.webp'
+import obeliskV08ContinentVillagesDesktop from '../assets/projects/obelisk/v08-continent-villages-desktop.webp'
+import obeliskV08ObeliskRebalanceDesktop from '../assets/projects/obelisk/v08-obelisk-rebalance-desktop.webp'
+import obeliskV08StablesBreedingDesktop from '../assets/projects/obelisk/v08-stables-breeding-desktop.webp'
+import obeliskV08StockpileSpritesDesktop from '../assets/projects/obelisk/v08-stockpile-sprites-desktop.webp'
+import obeliskV08TerritorySpritesDesktop from '../assets/projects/obelisk/v08-territory-sprites-desktop.webp'
+import obeliskV08WindmillParallelDesktop from '../assets/projects/obelisk/v08-windmill-parallel-desktop.webp'
 import portfolioAboutDesktop from '../assets/projects/portfolio/about-desktop.webp'
 import portfolioCover from '../assets/projects/portfolio/cover.webp'
 import portfolioHomeMobile from '../assets/projects/portfolio/home-mobile.webp'
@@ -433,15 +440,15 @@ export const PROJECTS = [
     meta: {
       role: { en: 'Game & Full-Stack Developer', pt: 'Game & Full-Stack Developer' },
       hosting: 'Vercel · Desktop Browser · Monorepo (React + Vite)',
-      timeline: { en: 'Nov 2026 - Present', pt: 'Nov 2026 - Presente' },
+      timeline: { en: 'Nov 2026 - Dec 2026', pt: 'Nov 2026 - Dez 2026' },
     },
     summary: {
-      en: 'Asynchronous desktop browser MMORTS inspired by Tribal Wars & TerraFirmaCraft—featuring a deterministic world engine across all 5 Ages.',
-      pt: 'MMORTS assíncrono para navegador desktop inspirado em Tribal Wars e TerraFirmaCraft—com motor determinístico nas 5 Eras jogáveis.',
+      en: 'Asynchronous desktop browser MMORTS inspired by Tribal Wars & TerraFirmaCraft—featuring a deterministic world engine, 3/4 sprite atlases, and 5 playable Ages.',
+      pt: 'MMORTS assíncrono para navegador desktop inspirado em Tribal Wars e TerraFirmaCraft—com motor determinístico, sprites 3/4 e 5 Eras jogáveis.',
     },
     description: {
-      en: 'Asynchronous, desktop-browser MMORTS combining Tribal Wars-style world exploration and marketplace trading with TerraFirmaCraft-inspired geological scarcity, prospecting, and seasonal survival. v0.7.0 completes all 5 Ages (Stone through Steel): Tier 5 evolving buildings, 9 Steel tools, Black/Red/Blue Mythic Steel alloys, 3-depth Obelisk expeditions (Outer Ring, Inner Sanctum, Obelisk Core), Tribal Wars-style Support Garrisons & Resource Convoys, and Sandbox Test Mode—backed by 87 automated Vitest tests.',
-      pt: 'MMORTS assíncrono para navegador desktop que combina exploração e comércio ao estilo Tribal Wars com escassez geológica, prospeção e sobrevivência sazonal inspiradas no TerraFirmaCraft. A v0.7.0 conclui as 5 Eras (da Pedra ao Aço): edifícios evolutivos Tier 5, 9 ferramentas em Aço, ligas míticas Black/Red/Blue Steel, expedições em 3 profundidades no Obelisco, guarnições de Apoio e Comboios de Recursos entre aldeias e Test Mode no Sandbox—com 87 testes Vitest.',
+      en: 'Asynchronous, desktop-browser MMORTS combining Tribal Wars-style world exploration and marketplace trading with TerraFirmaCraft-inspired geological scarcity, prospecting, and seasonal survival. v0.8.0 completes the Stage 8 economy & endgame rebalance: custom 3/4 hybrid PNG sprite atlases (48×48 buildings/terrain, 32×32 units & 106-icon items), 4-stage resource depletion, Neutral/Allied/Enemy Continent villages, 5-slot parallel Mills, pooled AoE extractors, Water Barrels, Stables/Apiaries, and Academy blueprint decryption—backed by 113 automated Vitest tests.',
+      pt: 'MMORTS assíncrono para navegador desktop que combina exploração e comércio ao estilo Tribal Wars com escassez geológica, prospeção e sobrevivência sazonal inspiradas no TerraFirmaCraft. A v0.8.0 conclui o reequilíbrio de economia e endgame (Stage 8): atlas de sprites PNG 3/4 (edifícios/terreno 48×48, unidades e 106 itens 32×32), 4 níveis de esgotamento de recursos, aldeias Neutras/Aliadas/Inimigas no Continente, Moinhos paralelos de 5 slots, extratores AoE, Barris de Água, Estábulos/Apiários e desencriptação na Academia—com 113 testes Vitest.',
     },
     highlights: [
       {
@@ -453,20 +460,20 @@ export const PROJECTS = [
         pt: 'Lei de Escala 25×: gera 6.250.000 sub-tiles on-demand a partir do tileSeed com interpolação segura para Fog of War',
       },
       {
-        en: 'Steel Age & Obelisk endgame: Tier 5 evolving buildings, Black/Red/Blue Mythic Steel alloys, 3-depth Obelisk expeditions, and inter-settlement Support/Resource Convoys',
-        pt: 'Idade do Aço e Obelisco: edifícios Tier 5, ligas míticas Black/Red/Blue Steel, expedições em 3 profundidades no Obelisco e Apoio/Comboios entre aldeias',
+        en: 'Custom 3/4 hybrid PNG sprite atlases (generateSprites.js), crenellated City Walls, 4-stage tile depletion, and Neutral/Allied/Enemy Continent villages',
+        pt: 'Atlas de sprites PNG 3/4 (generateSprites.js), Muralhas com ameias, esgotamento de tiles em 4 fases e aldeias Neutras/Aliadas/Inimigas',
       },
       {
-        en: 'Stone through Iron systems: 50 Ruins & Blueprints, Windmill/Watermill auto-crafting, Colonization, Bandit Conquest, N/P/K farming, and FEFO survival',
-        pt: 'Sistemas Pedra–Ferro: 50 Ruínas e Blueprints, Moinhos automáticos, Colonização, Conquista de Bandidos, agricultura N/P/K e sobrevivência FEFO',
+        en: 'Stage 8 economy & endgame: 5-slot parallel Windmill/Watermill, pooled AoE extractors, Water Barrels, Stables/Apiaries, Academy decryption, and 10k/35k/80k Obelisk',
+        pt: 'Economia e endgame Stage 8: Moinhos paralelos de 5 slots, extratores AoE, Barris de Água, Estábulos/Apiários, Academia e Obelisco 10k/35k/80k',
       },
       {
-        en: 'HTML5 Canvas with Tier 1–5 City/Wall overlays, Dev remaining-deposit heatmaps, Sandbox Test Mode, and HUD condition/degradation readouts',
-        pt: 'HTML5 Canvas com overlays Cidade/Muralha Tier 1–5, mapas Dev de depósitos restantes, Test Mode no Sandbox e indicadores de condição/degradação',
+        en: 'All 5 Ages (Stone → Steel) with Black/Red/Blue Mythic Steels, Regional Caravan Trade, Climate Events, and Tribal Wars-style Support/Resource convoys',
+        pt: 'Todas as 5 Eras (Pedra → Aço) com Black/Red/Blue Steel, Comércio Regional por Caravana, Eventos Climáticos e Apoio/Comboios entre aldeias',
       },
       {
-        en: 'Verified by 87 automated Vitest tests across 7 suites (determinism, invariants, all 5 Ages math, and benchmarks)',
-        pt: 'Verificado por 87 testes automatizados Vitest em 7 suites (determinismo, invariantes, matemática das 5 Eras e benchmarks)',
+        en: 'Verified by 113 automated Vitest tests across 9 suites (determinism, invariants, Stage 8 calibration, all 5 Ages math, and benchmarks)',
+        pt: 'Verificado por 113 testes automatizados Vitest em 9 suites (determinismo, invariantes, calibração Stage 8, 5 Eras e benchmarks)',
       },
     ],
     techStack: [
@@ -484,6 +491,96 @@ export const PROJECTS = [
     thumbnail: obeliskCover,
     screenshots: [],
     versions: [
+      {
+        version: 'v0.8.0',
+        title: {
+          en: 'Hybrid 3/4 Sprite Atlases & Stage 8 Rebalance',
+          pt: 'Atlas de Sprites 3/4 & Reequilíbrio Stage 8',
+        },
+        date: 'Dec 2026',
+        changes: [
+          {
+            en: 'Added zero-dependency deterministic PNG sprite atlas generator (48×48 buildings/terrain, 32×32 units & 106-icon items, 16×16 overlays), 4-stage Forest/Mine/Quarry depletion, and Neutral/Allied/Enemy Continent settlements',
+            pt: 'Adicionado gerador determinístico de atlas PNG (edifícios/terreno 48×48, unidades e 106 itens 32×32, overlays 16×16), esgotamento em 4 fases e aldeias Neutras/Aliadas/Inimigas no Continente',
+          },
+          {
+            en: 'Shipped Stage 8 economy & endgame rebalance: 5-slot parallel Mills, pooled AoE extractors, Water Barrels, Stables/Apiaries, Academy Blueprint decryption, Regional Caravan Trade, and 10k/35k/80k Obelisk scaling',
+            pt: 'Lançado o reequilíbrio Stage 8: Moinhos paralelos de 5 slots, extratores AoE, Barris de Água, Estábulos/Apiários, desencriptação na Academia, Comércio Regional e Obelisco 10k/35k/80k',
+          },
+        ],
+        screenshots: [
+          {
+            src: obeliskV08TerritorySpritesDesktop,
+            device: 'desktop',
+            route: '/sandbox',
+            label: { en: '3/4 Sprite Atlas Territory', pt: 'Território Sprites 3/4' },
+            caption: {
+              en: 'Imperial Capital territory rendered with 48×48 3/4 building sprites, crenellated City Wall perimeter, 4-stage Forest depletion, and 32×32 unit icons',
+              pt: 'Território da Capital Imperial com sprites 3/4 de edifícios 48×48, Muralha com ameias, esgotamento de floresta em 4 fases e ícones de unidades 32×32',
+            },
+          },
+          {
+            src: obeliskV08ContinentVillagesDesktop,
+            device: 'desktop',
+            route: '/sandbox?map=continent',
+            label: { en: 'Continent Neutral Villages', pt: 'Aldeias no Continente' },
+            caption: {
+              en: '100×100 Continent view showing 3/4 Neutral, Allied, and Capital village sprites alongside Ruins and mountain biomes',
+              pt: 'Vista Continental 100×100 com sprites 3/4 de aldeias Neutras, Aliadas e Capital junto a Ruínas e biomas de montanha',
+            },
+          },
+          {
+            src: obeliskV08StockpileSpritesDesktop,
+            device: 'desktop',
+            route: '/sandbox?modal=stockpile',
+            label: { en: '106-Icon Item Sprite Sheet', pt: 'Stockpile 106 Ícones' },
+            caption: {
+              en: 'Stockpile modal displaying smooth 32×32 SpriteIcon artwork across materials, ores, ingots, tools, and preserved food',
+              pt: 'Modal de Stockpile com ícones 32×32 do SpriteIcon para materiais, minérios, lingotes, ferramentas e alimentos conservados',
+            },
+          },
+          {
+            src: obeliskV08WindmillParallelDesktop,
+            device: 'desktop',
+            route: '/sandbox?modal=windmill',
+            label: { en: '5-Slot Parallel Windmill', pt: 'Moinho Paralelo 5 Slots' },
+            caption: {
+              en: 'Level 5 Steel Windmill running 5 parallel automated crafting slots with elevation speed bonus',
+              pt: 'Moinho de Vento de Aço Nível 5 a executar 5 espaços paralelos de produção automática com bónus de altitude',
+            },
+          },
+          {
+            src: obeliskV08StablesBreedingDesktop,
+            device: 'desktop',
+            route: '/sandbox?modal=stables',
+            label: { en: 'Stables & Breeding Nursery', pt: 'Estábulos & Criação' },
+            caption: {
+              en: 'Royal Breeding Stud (Stables) managing horse/donkey mounts and all-species breeding timers',
+              pt: 'Estábulos (Royal Breeding Stud) para gestão de montadas e temporizadores de criação de todas as espécies',
+            },
+          },
+          {
+            src: obeliskV08AcademyDecryptionDesktop,
+            device: 'desktop',
+            route: '/sandbox?modal=academy',
+            label: { en: 'Academy Blueprint Decryption', pt: 'Academia & Blueprints' },
+            caption: {
+              en: 'Grand Citadel Library (Academy) decrypting recovered Ruin Blueprints and Mythic Obelisk Codices',
+              pt: 'Biblioteca da Grande Cidadela (Academia) para desencriptar Blueprints de Ruínas e Códices Míticos do Obelisco',
+            },
+          },
+          {
+            src: obeliskV08ObeliskRebalanceDesktop,
+            device: 'desktop',
+            route: '/sandbox?modal=obelisk',
+            label: { en: 'Obelisk 10k/35k/80k Scaling', pt: 'Obelisco 10k/35k/80k' },
+            caption: {
+              en: 'Rebalanced 3-depth Obelisk (10,000 / 35,000 / 80,000 Guardian Power) with squad power and wipeout warning',
+              pt: 'Obelisco reequilibrado em 3 profundidades (10.000 / 35.000 / 80.000 de poder) com cálculo de esquadrão e aviso de derrota',
+            },
+          },
+        ],
+      },
       {
         version: 'v0.7.0',
         title: {
